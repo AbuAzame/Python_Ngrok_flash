@@ -56,7 +56,7 @@ for that reason, at first we have to istall the ngrok to our os. After istall it
 
 and for connect with our localhost:5000 we have to run: 
    
-   .\ngrok http 5000
+    .\ngrok http 5000
 
 after doing all this process we get a link that can open from anywhere that means we successfly make our local host become public host.....
 
