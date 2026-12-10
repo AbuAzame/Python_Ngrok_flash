@@ -1,4 +1,5 @@
-at first we have to check, Is the python istalled to our OS or not; to check that we have to open terminal and type
+at first we have to check, Is the python istalled to our OS or not; to check that we have to open terminal and type:
+
     python --version 
 
 For create enviroment in we have to type 
